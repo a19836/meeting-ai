@@ -8,26 +8,30 @@ This repository contains two main projects:
 - [Backend](./backend/README.md) — the Python service for meeting transcription, transcript summaries, audio capture, speaker diarization and more.
 - [Frontend](./frontend/README.md) — the React + Vite control panel for interacting with the backend API.
 
+## Requirements
+
+Ubuntu or other Linux OS.
+
 ## Images
 
 Backend Cli-UI:
-- [Console Menu 1](./backend/docs/imgs/backend_1.png)
-- [Console Menu 2](./backend/docs/imgs/backend_2.png)
-- [Start Recording a Meeting](./backend/docs/imgs/backend_3.png)
-- [Stop Recording a Meeting](./backend/docs/imgs/backend_4.png)
-- [Console Scripts](./backend/docs/imgs/backend_5.png)
-- [Start Web-server](./backend/docs/imgs/backend_6.png)
+<img src="./backend/docs/imgs/backend_1.png" alt="Console Menu 1" title="Console Menu 1" width="600"/>
+<img src="./backend/docs/imgs/backend_2.png" alt="Console Menu 2" title="Console Menu 2" width="600"/>
+<img src="./backend/docs/imgs/backend_3.png" alt="Start Recording a Meeting" title="Start Recording a Meeting" width="600"/>
+<img src="./backend/docs/imgs/backend_4.png" alt="Stop Recording a Meeting" title="Stop Recording a Meeting" width="600"/>
+<img src="./backend/docs/imgs/backend_5.png" alt="Console Scripts" title="Console Scripts" width="600"/>
+<img src="./backend/docs/imgs/backend_6.png" alt="Start Web-server" title="Start Web-server" width="600"/>
 
 Frontend Web-UI:
-- [Dashboard](./frontend/docs/imgs/frontend_1.png)
-- [Sessions and Transcripts](./frontend/docs/imgs/frontend_2.png)
-- [Recording a Meeting](./frontend/docs/imgs/frontend_3.png)
-- [Audio Devices List](./frontend/docs/imgs/frontend_4.png)
-- [Language Selection](./frontend/docs/imgs/frontend_5.png)
-- [Scripts](./frontend/docs/imgs/frontend_6.png)
-- [Scripts Results](./frontend/docs/imgs/frontend_7.png)
-- [Tests](./frontend/docs/imgs/frontend_8.png)
-- [Live Events](./frontend/docs/imgs/frontend_9.png)
+<img src="./frontend/docs/imgs/frontend_1.png" alt="Dashboard" title="Dashboard" width="600"/>
+<img src="./frontend/docs/imgs/frontend_2.png" alt="Sessions and Transcripts" title="Sessions and Transcripts" width="600"/>
+<img src="./frontend/docs/imgs/frontend_3.png" alt="Recording a Meeting" title="Recording a Meeting" width="600"/>
+<img src="./frontend/docs/imgs/frontend_4.png" alt="Audio Devices List" title="Audio Devices List" width="600"/>
+<img src="./frontend/docs/imgs/frontend_5.png" alt="Language Selection" title="Language Selection" width="600"/>
+<img src="./frontend/docs/imgs/frontend_6.png" alt="Scripts" title="Scripts" width="600"/>
+<img src="./frontend/docs/imgs/frontend_7.png" alt="Scripts Results" title="Scripts Results" width="600"/>
+<img src="./frontend/docs/imgs/frontend_8.png" alt="Tests" title="Tests" width="600"/>
+<img src="./frontend/docs/imgs/frontend_9.png" alt="Live Events" title="Live Events" width="600"/>
 
 ## Local (no docker)
 ### Quick Install
