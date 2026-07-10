@@ -15,6 +15,7 @@ Ubuntu or other Linux OS.
 ## Images
 
 Backend Cli-UI:
+
 <img src="./backend/docs/imgs/backend_1.png" alt="Console Menu 1" title="Console Menu 1" width="600"/>
 <img src="./backend/docs/imgs/backend_2.png" alt="Console Menu 2" title="Console Menu 2" width="600"/>
 <img src="./backend/docs/imgs/backend_3.png" alt="Start Recording a Meeting" title="Start Recording a Meeting" width="600"/>
@@ -23,6 +24,7 @@ Backend Cli-UI:
 <img src="./backend/docs/imgs/backend_6.png" alt="Start Web-server" title="Start Web-server" width="600"/>
 
 Frontend Web-UI:
+
 <img src="./frontend/docs/imgs/frontend_1.png" alt="Dashboard" title="Dashboard" width="600"/>
 <img src="./frontend/docs/imgs/frontend_2.png" alt="Sessions and Transcripts" title="Sessions and Transcripts" width="600"/>
 <img src="./frontend/docs/imgs/frontend_3.png" alt="Recording a Meeting" title="Recording a Meeting" width="600"/>
