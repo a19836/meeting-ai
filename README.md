@@ -1,7 +1,7 @@
-# Meeting AI
+# Meeting AI Spy
 
-Use this tool to listen to your meetings, transcribe them, summarize them, and more. 
-It can capture audio from your microphone or system audio, and it can also record Zoom, Microsoft Teams, Google Meet, or any other audio source—without anyone else knowing.
+Use this spy tool to listen to your meetings, transcribe them, summarize them, and more. 
+It can capture audio from your microphone or system audio, and it can also record Zoom, Microsoft Teams, Google Meet, or any other audio source - without anyone else knowing.
 
 This repository contains two main projects:
 
