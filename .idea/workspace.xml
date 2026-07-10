@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2e69f496-6ebc-45cd-a8f6-bde01e85809b" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_/var/www/html/github/meeting_ai" value="3GH7ZX0Wheeq9KvOKme6uVfci7v" />
+      <entry key="_/var/www/html/projects/python/meeting_ai" value="3FoGBzYbC4R639yS4EYUDApm8Nm" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="59634" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/transcritor" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.8081418539669503" />
+      <entry key="MS500" value="3.2256874075236066" />
+      <entry key="S2" value="3.7792000925789373" />
+      <entry key="S5" value="3.9092265785382923" />
+      <entry key="S10" value="3.9541931136343873" />
+      <entry key="S30" value="3.9921283500872216" />
+      <entry key="S60" value="4.165311222781673" />
+      <entry key="M2" value="4.827902675670283" />
+      <entry key="M5" value="6.132615856366839" />
+      <entry key="M10" value="6.9836126638366345" />
+      <entry key="M15" value="8.019386167817627" />
+      <entry key="M30" value="18.280454499272746" />
+      <entry key="H1" value="51.67640233678232" />
+      <entry key="H2" value="102.70413572379414" />
+      <entry key="H4" value="153.3040006768799" />
+      <entry key="D1" value="292.808205554436" />
+      <entry key="W1" value="412.6577631576871" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="9.85056393775746E-309" />
+      <entry key="M5" value="6.271687891678421E-124" />
+      <entry key="M10" value="2.504333821933177E-62" />
+      <entry key="M15" value="8.559757855772285E-42" />
+      <entry key="M30" value="2.9257063857763093E-21" />
+      <entry key="H1" value="5.408979927653926E-11" />
+      <entry key="H2" value="7.354576757131518E-6" />
+      <entry key="H4" value="0.0027119322921362707" />
+      <entry key="D1" value="0.3734333841993956" />
+      <entry key="W1" value="0.8687355452183935" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.7519561355531357" />
+      <entry key="MS500" value="3.2054495680402435" />
+      <entry key="S2" value="3.77329603005429" />
+      <entry key="S5" value="3.906786153764255" />
+      <entry key="S10" value="3.9529592967902425" />
+      <entry key="S30" value="3.9917129073916824" />
+      <entry key="S60" value="4.165090806324723" />
+      <entry key="M2" value="4.827767729054601" />
+      <entry key="M5" value="6.132542296114484" />
+      <entry key="M10" value="6.983569394119996" />
+      <entry key="M15" value="8.01935133732522" />
+      <entry key="M30" value="18.280405270241435" />
+      <entry key="H1" value="51.676324238666105" />
+      <entry key="H2" value="102.70405910587216" />
+      <entry key="H4" value="153.30664278827481" />
+      <entry key="D1" value="293.1815842147274" />
+      <entry key="W1" value="413.5264834029665" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FoGBzYbC4R639yS4EYUDApm8Nm" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="LOCAL" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/var/www/html/github/meeting_ai",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.github.copilot.settings.chat.ChatConfigurable",
+    "ts.external.directory.path": "/var/www/html/github/meeting_ai/frontend/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/backend" />
+      <recent name="$PROJECT_DIR$/frontend" />
+      <recent name="$PROJECT_DIR$/transcripts/20260702_171120_bkp" />
+      <recent name="$PROJECT_DIR$/transcripts" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/backend/docs" />
+      <recent name="$PROJECT_DIR$/doc" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-245168a56dbd-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.25134.203" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2e69f496-6ebc-45cd-a8f6-bde01e85809b" name="Changes" comment="" />
+      <created>1782733877883</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782733877883</updated>
+      <workItem from="1783004186420" duration="8345000" />
+      <workItem from="1783087535959" duration="11000" />
+      <workItem from="1783344988538" duration="5460000" />
+      <workItem from="1783508217171" duration="26915000" />
+      <workItem from="1783616256374" duration="351000" />
+      <workItem from="1783616699589" duration="18000" />
+      <workItem from="1783616729300" duration="214000" />
+      <workItem from="1783673701147" duration="16630000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

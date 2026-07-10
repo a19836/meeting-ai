@@ -1,0 +1,77 @@
+audio:
+  sample_rate: 16000
+  channels: 2
+  chunk_seconds: 300
+  dtype: float32
+
+recording:
+  auto_start: false
+  output_dir: ../transcripts
+  mode: file_backed_queue
+  delete_chunks_after_transcription: false
+  audio_chunks_subdir: audio_chunks
+  separate_source_files: true   # true: one file per source; false: single mixed file
+  stream_block_seconds: 0.5
+  rotate_min_seconds: 60.0      # minimum chunk duration before rotation can happen (1 minute)
+  rotate_silence_seconds: 0.8   # trailing silence needed to rotate naturally
+  rotate_force_max_seconds: 120.0  # force rotation even without silence (2 minutes)
+
+whisper:
+  model: base.en
+  language: auto
+  device: cpu
+  compute_type: int8
+  batch_size: 24
+  diarization_source: all  # all | system_audio | microphone | none
+  # ⚠️  IMPORTANT: Set pyannote_auth_token in config.local.yaml (git-ignored) or via HUGGINGFACE_HUB_TOKEN env var
+  pyannote_auth_token: ""
+
+speaker_matching:
+  # PyAnnote thresholds: lowered to 0.75 to match same speaker at different times
+  # (natural variation in same speaker embeddings is 0.85-0.90)
+  pyannote_similarity_threshold: 0.95
+  fallback_similarity_threshold: 0.90
+  chunk_similarity_threshold: 0.95
+
+  # Source-specific thresholds (override global thresholds for each audio source)
+  system_audio:
+    # Remote/loopback speech varies more across short turns; use a lower threshold
+    # to avoid splitting the same person into new speaker IDs.
+    primary_similarity_min: 0.90
+    fallback_similarity_min: 0.90
+    chunk_similarity_min: 0.90
+
+  microphone:
+    primary_similarity_min: 0.85
+    fallback_similarity_min: 0.80
+    chunk_similarity_min: 0.85
+
+  force_new_system_audio_without_pyannote: false
+
+transcript:
+  cross_source_dedup_enabled: true
+  cross_source_dedup_window_seconds: 12.0
+  cross_source_dedup_similarity: 0.92
+  cross_source_dedup_min_chars: 16
+  cross_source_dedup_source_priority: [system_audio, microphone]
+
+summary:
+  enabled: true
+  api_url: https://api.openai.com/v1/chat/completions
+  # ⚠️  IMPORTANT: Set api_key in config.local.yaml (git-ignored) or via OPENAI_API_KEY env var
+  api_key: ""
+  api_key_env_name: OPENAI_API_KEY
+  model: gpt-4o-mini
+  temperature: 0.2
+  max_input_chars: 12000
+  max_output_tokens: 220
+  sentence_count: 4
+
+logging:
+  level: DEBUG
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+web:
+  host: 0.0.0.0
+  port: 8000
+

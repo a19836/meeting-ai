@@ -1,0 +1,44 @@
+services:
+  backend:
+    container_name: meeting-ai-backend
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      PULSE_SERVER: unix:/tmp/pulse/native
+      PULSE_COOKIE: /tmp/pulse/cookie
+      PULSE_DEBUG: "0"
+      LIBPULSE_DEBUG: "0"
+    devices:
+      - /dev/snd:/dev/snd
+    group_add:
+      - audio
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
+    volumes:
+      - ./transcripts:/transcripts
+      - ./backend/config.local.yaml:/app/config.local.yaml:ro
+      - ${XDG_RUNTIME_DIR}/pulse/native:/tmp/pulse/native
+      - ${HOME}/.config/pulse/cookie:/tmp/pulse/cookie:ro
+    restart: unless-stopped
+
+  frontend:
+    container_name: meeting-ai-frontend
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        # Baked into the JS bundle — the browser-visible URL for the backend API.
+        # Default: same host as the user's browser on port 8000 (backend is port-mapped).
+        # Override with your server's IP/hostname if deploying remotely, e.g.:
+        #   VITE_API_BASE_URL=http://192.168.1.10:8000
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-http://localhost:8000}
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+
+

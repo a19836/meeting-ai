@@ -1,0 +1,14 @@
+# Local Development Configuration with Secrets
+# ⚠️  NEVER COMMIT THIS FILE — it's git-ignored for a reason
+# This file stores sensitive API keys and tokens that should never be in version control
+
+summary:
+  # Your OpenAI API key for meeting summaries
+  api_key: "YOUR_OPENAI_API_KEY_HERE"
+  # Optional: if api_key is empty, Meeting AI will read this env var name from the system
+  api_key_env_name: "OPENAI_API_KEY"
+
+whisper:
+  # Your Hugging Face token for pyannote diarization
+  pyannote_auth_token: "YOUR_HF_TOKEN_HERE"  # Optional: can be set here instead of env var; env var still takes precedence
+

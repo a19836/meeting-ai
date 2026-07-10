@@ -1,0 +1,111 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meeting-ai"
+version = "1.0.0"
+description = "Meeting AI - Intelligent meeting transcription and analysis with speaker diarization"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "JPinto", email = "a19836@gmail.com"}
+]
+keywords = [
+    "meeting",
+    "transcription",
+    "speech-to-text",
+    "speaker-diarization",
+    "audio-processing",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Multimedia :: Sound/Audio",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "faster-whisper>=0.10.0",
+    "sounddevice>=0.4.5",
+    "soundfile>=0.12.1",
+    "numpy>=1.24.0",
+    "pyyaml>=6.0",
+    "scipy>=1.11.0",
+    "python-dateutil>=2.8.2",
+    "rich>=13.0.0",
+    "torch>=2.2.0",
+    "pyannote.audio>=3.3.2",
+    "omegaconf>=2.3.0",
+    "pydantic>=2.0.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "httpx2>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "black>=23.0.0",
+    "isort>=5.0.0",
+    "flake8>=6.0.0",
+]
+docs = [
+    "sphinx>=5.0.0",
+    "sphinx-rtd-theme>=1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/a19836/meeting-ai"
+Documentation = "https://github.com/a19836/meeting-ai/tree/main/docs"
+Repository = "https://github.com/a19836/meeting-ai.git"
+Issues = "https://github.com/a19836/meeting-ai/issues"
+
+[project.scripts]
+meeting-ai = "meeting_ai.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["meeting_ai*"]
+
+[tool.setuptools.package-data]
+meeting_ai = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+addopts = "-v --strict-markers"
+cache_dir = "/tmp/.pytest_cache"
+filterwarnings = [
+    "ignore:The get_cmap function was deprecated in Matplotlib 3\\.7.*:matplotlib._api.deprecation.MatplotlibDeprecationWarning",
+]
+
+[tool.black]
+line-length = 100
+target-version = ["py38", "py39", "py310", "py311"]
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+line_length = 100
+skip_gitignore = true
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+ignore_missing_imports = true
+

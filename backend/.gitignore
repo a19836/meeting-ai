@@ -1,0 +1,12 @@
+# Local virtual environment
+venv/
+
+# Generated transcript outputs
+transcripts/
+
+# src/meeting_ai.egg-info is created by setuptools/pip (usually after pip install -e . or build-related commands). If you delete it: usually fine; it gets regenerated on next install/build.
+ *.egg-info/
+
+# Local development config with secrets (never commit)
+config.local.yaml
+

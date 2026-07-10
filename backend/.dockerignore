@@ -1,0 +1,25 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Local runtime artifacts
+transcripts/
+*.log
+
+# Git and editor
+.git/
+.idea/
+.vscode/
+
+# Local-only secrets/config
+config.local.yaml
+config.local.example.yaml
+
