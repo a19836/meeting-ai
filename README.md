@@ -16,24 +16,24 @@ Ubuntu or other Linux OS.
 
 Backend Cli-UI:   
 
-<img src="./backend/docs/imgs/backend_1.png" alt="Console Menu 1" title="Console Menu 1" width="600"/>
-<img src="./backend/docs/imgs/backend_2.png" alt="Console Menu 2" title="Console Menu 2" width="600"/>
-<img src="./backend/docs/imgs/backend_3.png" alt="Start Recording a Meeting" title="Start Recording a Meeting" width="600"/>
-<img src="./backend/docs/imgs/backend_4.png" alt="Stop Recording a Meeting" title="Stop Recording a Meeting" width="600"/>
-<img src="./backend/docs/imgs/backend_5.png" alt="Console Scripts" title="Console Scripts" width="600"/>
-<img src="./backend/docs/imgs/backend_6.png" alt="Start Web-server" title="Start Web-server" width="600"/>
+<img src="./backend/docs/imgs/backend_1.png" alt="Console Menu 1" title="Console Menu 1" style="max-width:600px;"/>
+<img src="./backend/docs/imgs/backend_2.png" alt="Console Menu 2" title="Console Menu 2" style="max-width:600px;"/>
+<img src="./backend/docs/imgs/backend_3.png" alt="Start Recording a Meeting" title="Start Recording a Meeting" style="max-width:600px;"/>
+<img src="./backend/docs/imgs/backend_4.png" alt="Stop Recording a Meeting" title="Stop Recording a Meeting" style="max-width:600px;"/>
+<img src="./backend/docs/imgs/backend_5.png" alt="Console Scripts" title="Console Scripts" style="max-width:600px;"/>
+<img src="./backend/docs/imgs/backend_6.png" alt="Start Web-server" title="Start Web-server" style="max-width:600px;"/>
 
 Frontend Web-UI:   
 
-<img src="./frontend/docs/imgs/frontend_1.png" alt="Dashboard" title="Dashboard" width="600"/>
-<img src="./frontend/docs/imgs/frontend_2.png" alt="Sessions and Transcripts" title="Sessions and Transcripts" width="600"/>
-<img src="./frontend/docs/imgs/frontend_3.png" alt="Recording a Meeting" title="Recording a Meeting" width="600"/>
-<img src="./frontend/docs/imgs/frontend_4.png" alt="Audio Devices List" title="Audio Devices List" width="600"/>
-<img src="./frontend/docs/imgs/frontend_5.png" alt="Language Selection" title="Language Selection" width="600"/>
-<img src="./frontend/docs/imgs/frontend_6.png" alt="Scripts" title="Scripts" width="600"/>
-<img src="./frontend/docs/imgs/frontend_7.png" alt="Scripts Results" title="Scripts Results" width="600"/>
-<img src="./frontend/docs/imgs/frontend_8.png" alt="Tests" title="Tests" width="600"/>
-<img src="./frontend/docs/imgs/frontend_9.png" alt="Live Events" title="Live Events" width="600"/>
+<img src="./frontend/docs/imgs/frontend_1.png" alt="Dashboard" title="Dashboard" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_2.png" alt="Sessions and Transcripts" title="Sessions and Transcripts" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_3.png" alt="Recording a Meeting" title="Recording a Meeting" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_4.png" alt="Audio Devices List" title="Audio Devices List" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_5.png" alt="Language Selection" title="Language Selection" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_6.png" alt="Scripts" title="Scripts" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_7.png" alt="Scripts Results" title="Scripts Results" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_8.png" alt="Tests" title="Tests" style="max-width:600px;"/>
+<img src="./frontend/docs/imgs/frontend_9.png" alt="Live Events" title="Live Events" style="max-width:600px;"/>
 
 ## Local (no docker)
 ### Quick Install
